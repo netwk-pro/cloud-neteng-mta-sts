@@ -1,3 +1,3 @@
-# m-netengcc-mta-sts
+# cloud-neteng-mta-sts
 
-Well-known folder for mta-sts policy file
+Well-known folder for MTA-STS policy file.

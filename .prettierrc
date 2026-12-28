@@ -4,7 +4,7 @@
   "trailingComma": "es5",
   "bracketSameLine": true,
   "bracketSpacing": true,
-  "proseWrap": "preserve",
+  "proseWrap": "always",
   "endOfLine": "lf",
   "printWidth": 80,
   "arrowParens": "always",
